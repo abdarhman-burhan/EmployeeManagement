@@ -102,16 +102,16 @@ The application will open in the browser.
 ## Screenshots
 
 ### Employees List
-![Employees List](screenshots/employees-list.png)
+![Employees List](EmployeeManagement/screenshots/Employees%20List.png)
 
 ### Add Employee
-![Add Employee](screenshots/add-employee.png)
+![Add Employee](EmployeeManagement/screenshots/Add%20Employee.png)
 
 ### Edit Employee
-![Edit Employee](screenshots/edit-employee.png)
+![Edit Employee](EmployeeManagement/screenshots/Edit%20Employee.png)
 
-### Search and Filter
-![Search and Filter](screenshots/search-filter.png)
+### Search & Filter
+![Search & Filter](EmployeeManagement/screenshots/Search%20%26%20Filter.png)
 
 ## What I Learned
 
