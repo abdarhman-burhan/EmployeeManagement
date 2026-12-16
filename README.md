@@ -102,13 +102,16 @@ The application will open in the browser.
 ## Screenshots
 
 ### Employees List
-_Add screenshot here._
+![Employees List](screenshots/employees-list.png)
 
 ### Add Employee
-_Add screenshot here._
+![Add Employee](screenshots/add-employee.png)
 
 ### Edit Employee
-_Add screenshot here._
+![Edit Employee](screenshots/edit-employee.png)
+
+### Search and Filter
+![Search and Filter](screenshots/search-filter.png)
 
 ## What I Learned
 
